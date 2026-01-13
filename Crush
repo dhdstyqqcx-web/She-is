@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Message</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: center; background-color: #fff0f5; padding: 50px; color: #333; }
+        .container { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); display: inline-block; }
+        h1 { color: #d63384; }
+        p { font-size: 1.2rem; line-height: 1.6; }
+        .highlight { color: #d63384; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Are you crazy?</h1>
+        <p>உன்னை மாதிரி இன்னொருத்தரை நான் படைக்கவே இல்ல.</p>
+        <p>Don’t even try to find someone like that.</p>
+        <hr>
+        <p>இந்த உலகத்திலேயே நான் பார்த்த மிக அழகான<br>
+        <span class="highlight">My Mess & Noodles மண்டை நீ தான்</span> —<br>
+        செலிப்ரிட்டீஸ் எல்லாம் சைட்ல தான் 😌</p>
+        <p>அப்புறம்…<br>
+        <strong>DILA CHAN</strong> ரொம்ப நல்ல பையன்.<br>
+        முருகன் நானே சொல்றேன்.<br>
+        முழுசா நம்பலாம் 😉🤭</p>
+    </div>
+</body>
+</html>
